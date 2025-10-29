@@ -1,0 +1,87 @@
+.todo-form {
+  margin-bottom: var(--spacing-xl);
+  padding: var(--spacing-lg);
+  background-color: var(--color-bg-secondary);
+  border-radius: var(--border-radius-md);
+  border: 1px solid var(--color-border);
+}
+
+.todo-form-title {
+  font-size: var(--font-size-xl);
+  font-weight: 600;
+  margin-bottom: var(--spacing-lg);
+  color: var(--color-text-primary);
+}
+
+.todo-form-group {
+  margin-bottom: var(--spacing-md);
+}
+
+.todo-form-label {
+  display: block;
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.todo-form-input,
+.todo-form-textarea {
+  width: 100%;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--border-radius-md);
+  font-size: var(--font-size-base);
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  transition: all 0.2s;
+}
+
+.todo-form-input:focus,
+.todo-form-textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.1);
+}
+
+.todo-form-textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.todo-form-actions {
+  display: flex;
+  gap: var(--spacing-sm);
+  justify-content: flex-end;
+}
+
+.todo-form-button {
+  padding: var(--spacing-sm) var(--spacing-lg);
+  border-radius: var(--border-radius-md);
+  font-size: var(--font-size-base);
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.todo-form-button.submit {
+  background-color: var(--color-primary);
+  color: white;
+}
+
+.todo-form-button.submit:hover {
+  background-color: var(--color-primary-dark);
+}
+
+.todo-form-button.submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.todo-form-button.cancel {
+  background-color: var(--color-bg-tertiary);
+  color: var(--color-text-primary);
+}
+
+.todo-form-button.cancel:hover {
+  background-color: var(--color-border-dark);
+}
